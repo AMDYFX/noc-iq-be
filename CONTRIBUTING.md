@@ -607,10 +607,11 @@ The configuration is `./.pre-commit-config.yaml` and includes:
 - **mypy** for type checking
 - **check-yaml**, **end-of-file-fixer**, **trailing-whitespace** for repository hygiene
 
-Run the hooks manually on all files with:
+Run the hooks manually on all files with either command:
 
 ```bash
 pre-commit run --all-files
+make precommit
 ```
 
 ### Release Drift Check
